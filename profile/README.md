@@ -20,7 +20,7 @@
 ![Members](https://img.shields.io/badge/Membres-100-1565c0?style=for-the-badge&logo=github&logoColor=white)
 ![Stars](https://img.shields.io/badge/Stars-8-ffd700?style=for-the-badge&logoColor=white)
 
-<sub>Stats mises à jour le 24/12/2026 à 12:04 UTC</sub>
+<sub>Stats mises à jour le 25/12/2026 à 00:08 UTC</sub>
 <!-- ORG_STATS_END -->
 
 </div>
@@ -110,14 +110,14 @@ lab: exercice VLAN trunk/access complete
 ### 🥈 [php-mysql](https://github.com/Satom-IT-Learning-Solutions/php-mysql)
 > Parcours guidé PHP et MySQL pour débutants
 
-![Language](https://img.shields.io/badge/Langage-PHP-0d47a1?style=flat-square) ![Commits](https://img.shields.io/badge/Commits_7j-4-1976d2?style=flat-square) ![Stars](https://img.shields.io/badge/Stars-0-ffd700?style=flat-square) ![Forks](https://img.shields.io/badge/Forks-1-1565c0?style=flat-square) ![Updated](https://img.shields.io/badge/Dernier_push-2026.12.17-1976d2?style=flat-square)
+![Language](https://img.shields.io/badge/Langage-PHP-0d47a1?style=flat-square) ![Commits](https://img.shields.io/badge/Commits_7j-0-1976d2?style=flat-square) ![Stars](https://img.shields.io/badge/Stars-0-ffd700?style=flat-square) ![Forks](https://img.shields.io/badge/Forks-1-1565c0?style=flat-square) ![Updated](https://img.shields.io/badge/Dernier_push-2026.12.17-1976d2?style=flat-square)
 
-### 🥉 [csharp-poo-debutant](https://github.com/Satom-IT-Learning-Solutions/csharp-poo-debutant)
-> Parcours pas à pas de programmation orientée objet en C# avec .NET 10
+### 🥉 [fsharp-fp-debutant](https://github.com/Satom-IT-Learning-Solutions/fsharp-fp-debutant)
+> Cours débutant de programmation fonctionnelle en F#
 
-![Language](https://img.shields.io/badge/Langage-C#-0d47a1?style=flat-square) ![Commits](https://img.shields.io/badge/Commits_7j-4-1976d2?style=flat-square) ![Stars](https://img.shields.io/badge/Stars-0-ffd700?style=flat-square) ![Forks](https://img.shields.io/badge/Forks-0-1565c0?style=flat-square) ![Updated](https://img.shields.io/badge/Dernier_push-2026.12.17-1976d2?style=flat-square)
+![Language](https://img.shields.io/badge/Langage-F#-0d47a1?style=flat-square) ![Commits](https://img.shields.io/badge/Commits_7j-0-1976d2?style=flat-square) ![Stars](https://img.shields.io/badge/Stars-0-ffd700?style=flat-square) ![Forks](https://img.shields.io/badge/Forks-0-1565c0?style=flat-square) ![Updated](https://img.shields.io/badge/Dernier_push-2026.12.17-1976d2?style=flat-square)
 
-<sub>Classement basé sur les commits des 7 derniers jours — mis à jour le 24/12/2026 à 12:04 UTC</sub>
+<sub>Classement basé sur les commits des 7 derniers jours — mis à jour le 25/12/2026 à 00:08 UTC</sub>
 <!-- TOP_REPOS_END -->
 
 ## 🐍 Activité de l'organisation
